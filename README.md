@@ -47,15 +47,17 @@ Para ver la animación desde el principio, recarga la página (F5).
 
 ```
 ascii-lirios/
-├── index.html            # Página principal
+├── index.html                    # Página principal
 ├── assets/
 │   ├── css/
-│   │   └── style.css     # Estilos: lienzos a pantalla completa y resplandor
+│   │   └── style.css             # Estilos: lienzos a pantalla completa y resplandor
 │   ├── js/
-│   │   └── main.js       # Escena, animación y render ASCII
+│   │   └── main.js               # Escena, animación y render ASCII
 │   └── img/
-│       ├── favicon.svg   # Icono de la pestaña
-│       └── preview.png   # Imagen de vista previa
+│       ├── favicon-32.png        # Icono de la pestaña
+│       ├── icon-192.png          # Icono en alta resolución (Android)
+│       ├── apple-touch-icon.png  # Icono al añadir a inicio en iPhone
+│       └── preview.png           # Imagen de vista previa
 └── README.md
 ```
 
